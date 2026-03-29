@@ -21,12 +21,8 @@ echo [OK] Arquivos adicionados com sucesso!
 echo.
 
 echo [2/3] Criando commit...
-for /f "tokens=1-3 delims=/ " %%a in ('date /t') do set mydate=%%c-%%a-%%b
-for /f "tokens=1-2 delims=: " %%a in ('time /t') do set mytime=%%a:%%b
-set commit_msg=Update - %mydate% %mytime%
-echo Mensagem do commit: %commit_msg%
-echo Comando: git commit -m "%commit_msg%"
-git commit -m "%commit_msg%" 2>&1
+echo Comando: git commit -m "Update"
+git commit -m "Update" 2>&1
 if %errorlevel% neq 0 (
     echo.
     echo [AVISO] Nenhum commit criado (possivelmente nao ha mudancas para commitar).
