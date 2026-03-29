@@ -6,8 +6,8 @@ echo ========================================
 echo.
 
 echo [1/3] Adicionando todos os arquivos...
-echo Comando: git add .
-git add . 2>&1
+echo Comando: git add --all
+git add --all 2>&1
 if %errorlevel% neq 0 (
     echo.
     echo [ERRO] Falha ao executar git add!
